@@ -14,7 +14,7 @@ import {
   ScatterChart, Scatter, AreaChart, Area
 } from "recharts";
 
-const API_BASE = "https://econocausal-api-kidd.onrender.com";
+const API_BASE = "https://econocausal-backend-x5yk.onrender.com";
 
 const PAGES = [
   { id: "overview", label: "Overview", icon: LayoutDashboard },
@@ -1851,5 +1851,6 @@ function App() {
 
 
 export default App;
+
 
 
