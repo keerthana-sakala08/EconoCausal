@@ -15,11 +15,10 @@ import os
 
 app = Flask(__name__)
 
-allowed_origins = ["http://localhost:5173"]
-
-frontend_url = os.environ.get("FRONTEND_URL")
-if frontend_url:
-    allowed_origins.append(frontend_url)
+allowed_origins = [
+    "http://localhost:5173",
+    "https://econocausal1.netlify.app"
+]
 
 CORS(app, resources={
     r"/api/*": {"origins": allowed_origins}
